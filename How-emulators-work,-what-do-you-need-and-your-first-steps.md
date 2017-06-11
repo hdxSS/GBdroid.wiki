@@ -63,8 +63,11 @@ OKAY Let's pop the windows Calculator and put it in programmer mode (VIEW - PROG
 Well now we are in business, you can change the mode between HEX/DEC/OCT/BIN And at this time i want you to focus on the BIN(binary mode)
 
 Let's do a quick experiment and hopefully you will have your first AHA! moment
+
 input 1111 1111
+
 The first thing you may notice is that the number grows from the Right to the Left, but now that we have filled all those 1, we can do several things. for example change the mode to DEC and Yep sure enough you are seeing (255), now change the mode to HEX. You should see FF or as we will refer to them from now onward 0xFF
+
 
 Let's break this down... Some of you maybe already had the AHA moment i was talking about. Most old arcades worked on 1byte Registers (a container for CPU math work, like score or level number) so as you reached level 255 the game would crash and you encountered the "Kill screen" as is known but... WHY? well.. you have an 8bit container... but what happens if we add 1? Go into decimal mode (and input 255 + 1)
 Okay, you and me know, that should be add to 256, but take a look at the binary representation below the number
