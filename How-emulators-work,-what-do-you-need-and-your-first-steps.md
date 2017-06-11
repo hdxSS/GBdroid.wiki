@@ -1,6 +1,6 @@
 Emulators are programs which function is to recreate as closely as possible the target system you are trying to emulate
 
-**What do you need to create a emulator?**
+**What do you need to create an emulator?**
 
 *  -Documents describing the components of the target machine
 *  -Documents or spreadsheets with info on the target CPU. Most consoles are based on CPUs available in the market at the time of their release. Granted there will be differences, but that's not gonna stop you isn't?? :P
