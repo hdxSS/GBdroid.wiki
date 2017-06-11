@@ -49,7 +49,7 @@ Here we have a container and this container can hold 8 BITS, thus each one of th
 
 Why did I draw them like that? Well cause' when you have 8 BITS coupled like that is called a BYTE and BYTES have a lower region and an upper region. Just like with Arabic numbers 0000000002 is still 2 no matter how many left hand zeroes you have. Well Bytes work just like that, they have a MOST SIGNIFICANT BIT [MSB], AND A LESS SIGNIFICANT BIT [LSB], further more they are coupled into NIBBLES. A NIBBLE is a 4bit structure, so all combined... TADA behold my ASCII drawing skills
 
-MSB [0][0][0][0] [0][0][0][0] LSB    <---- Read order (The number may grow using more left Hand spaces) 
+MSB [0][0][0][0] [0][0][0][0] LSB  <- Read order (The number may grow using more left Hand spaces) 
     UPPER NIBBLE  LOWER NIBBLE
 
 Okay, hopefully you are still awake (it gets better believe me xD ) So now we speak the same language. we can start laying the ground work
