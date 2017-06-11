@@ -145,7 +145,7 @@ Also take notice that it mentions that programs usually start at **0x200**, but 
 So how could we implement that, programming wise? Well first don't forget to include those Pre compiled headers :P
 
 
-Let's start th by laying the ground Work
+Let's start by laying the ground Work
 
 We need an structure that can hold 4096 positions of 1 byte each, well for each position we could use unsigned char, but what about the positions... Well if you use an array you can lay how many position you want
 
