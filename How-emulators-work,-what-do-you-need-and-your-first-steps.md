@@ -14,50 +14,69 @@ Emulators are programs which function is to recreate as closely as possible the 
 *  -The will to learn, to go on no matter what hardships you may encounter (you will, rather)*
 *  -A high tolerance towards failures and understanding you are not going to code an emulator overnight
 
+
 Okay, now you know all that you need to work on your emulator. Where should you start, you ask me?
+
 
 How about implementing a chip8 interpreter?
 **BUT I WANNA DO SUPER NINTENDO / GAMEBOY!!! and that sounds boring ....**
 
+
 Hold your horses sir/madam! As tempting as it may sound, implementing a Gameboy emulator as your first project is not advisable. Gameboy and similar complexity consoles start dwelling in the realm of memory interrupts, of multi color screens and most important... they have a metric shit ton (yes, this is accurate) of Opcodes. Furthermore the amount of work you will need to do before you see any kind of improvement or results is often too much to handle for newcomers.
+
 
 That's why every seasoned n00b like me will direct you to Chip8. 
 Okay, turn that frown upside down, I know you are dissapointed, but that's how it is, so let's make the most out of it
 
+
 Chip8 it's a low complexity THING. yep it doesn't even qualify as a console, it only has 35 opcodes so implementing the CPU should be a cinch, out of those 35 opcodes you will find at most 5 that are actually hard to implement, but i can help you with those :D
 The best part is that you will be seeing results in no time (granted you will be banging your head against the wall after that happens, but hey... you wouldn't be here if you weren't a masochist / programmer aahha )
+
 
 Chip8 resources are vast an useful. the very best i've found is 
 http://www.multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/
 
+
 it contains a master class on Bitwise instructions and most of my guidance will come as derivative if you follow that guide. I will thought, try to explain things a little more in depth so you can have a firm grasp and lots of AHA! moments.
+
 
 About the last thing... I believe you can copy code and get your emulator running really fast, but sadly you will be tricking yourself into not knowing how to follow up, or finding out that after your project, you don't have the technical knowledge to go on your own and jump into more complex systems. 
 
+
 As an automation engineer I believe the best way to learn is by yourself and having AHA! moments, that's why i'm not gonna spoon feed you with code. Rather i'll teach the fundamentals you will need to continue growing on your own
+
 
 Let's go then! First we will be talking about Variable types
 
+
 I know you can find a lot of information on the internet about variable types, but it will not sink in until you realize your are cramming an elephant into a shoe box or using ship containers to hold a neddle.
+
 
 Okay, so let's start by the very basics, High level languages use variables, but when your program is finished and you want to test it or make a release build, the compiler will transform all your your beautiful variables into 0s and 1s,
 the most basic unity of those 0s and 1s is the BIT
 
+
 Here we have a container and this container can hold 8 BITS, thus each one of those [0] is representing a BIT 
+
 
 [0][0][0][0] [0][0][0][0]
 
+
 Why did I draw them like that? Well cause' when you have 8 BITS coupled like that is called a BYTE and BYTES have a lower region and an upper region. Just like with Arabic numbers 0000000002 is still 2 no matter how many left hand zeroes you have. Well Bytes work just like that, they have a MOST SIGNIFICANT BIT [MSB], AND A LESS SIGNIFICANT BIT [LSB], further more they are coupled into NIBBLES. A NIBBLE is a 4bit structure, so all combined... TADA behold my ASCII drawing skills
+
 
 MSB [0][0][0][0] [0][0][0][0] LSB  <- Read order (The number may grow using more left Hand spaces) 
     UPPER NIBBLE  LOWER NIBBLE
+
 
 Okay, hopefully you are still awake (it gets better believe me xD ) So now we speak the same language. we can start laying the ground work
 
 Most easy systems don't use much memory, thus We will be dealing with a lot of 1 Byte (8 bits) and 2 Bytes(16 bits) variables
 
+
 One of the most used variables when dealing with 1 byte variables is CHAR and for 2 bytes is SHORT
 At this point it will be wise to know that variable size means it can hold numbers between a given range and that variables can be signed (meaning they can be positive and negative) or unsigned (only positive numbers allowed) a rule of thumb when starting on emulation is that negatives values are BAD so just use unsigned ones until you get a better grasp of what you need for certain cases
+
 
 OKAY Let's pop the windows Calculator and put it in programmer mode (VIEW - PROGRAMMER) Feeling like a pro yet? 
 Well now we are in business, you can change the mode between HEX/DEC/OCT/BIN And at this time i want you to focus on the BIN(binary mode)
@@ -75,23 +94,32 @@ Okay, you and me know, that should be add to 256, but take a look at the binary 
 [0][0][0][1] [0][0][0][0] [0][0][0][0]
 
 Yep you went from this
-             [1][1][1][1] [1][1][1][1]   = 255 = 0xFF
+           
+              [1][1][1][1] [1][1][1][1]   = 255 = 0xFF
+
 to this
-[0][0][0][1] [0][0][0][0] [0][0][0][0]   = 256 = 0x100                 
+
+ [0][0][0][1] [0][0][0][0] [0][0][0][0]   = 256 = 0x100                 
+
 
 The explanation is rather simple. When you add [0][9] + [0][1] in plain Arabic numbers, you obtain [1][0] in other words  you CARRY the 1, well with bits it happens the very same, Now imagine you only have a 8 digit display
 [1][1][1][1] [1][1][1][1] you went from this
 [0][0][0][0] [0][0][0][0] to this
 
+
 That's why old games have kill screens. You overflow the memory and all those precious numbers, the CPU was storing on an 8 bit container, are suddenly gone
+
 
 If you already learned to follow my style, you may have taken notice that I said a CARRY like it's important... Well Carries are really a big deal for us. A carry occurs when you go past 0xFF. Another type of carry is the BORROW, and a borrow, just as in math, occurs when you go from 256 to less or equal than 255. Okay i'll go deeper when we really need to comprehend all of this.
 
+
 As my preferred language is C++ I will be focusing on that lang, but you should be fine as most variable types are shared through all languages. Java may have issues with signed and unsigned variables, but why are you using JAVA! ahha, JK just find a workaround and comeback, or just switch to C++ if you want the full experience :P
  
+
 So I already gave you all you need to start mapping your own emulator
 unsigned char -> an 8bit/1byte container that can hold numbers between 0-255
 unsigned short -> a 16bit/2 byte container that can hold numbers between 0 and 65535
+
 
 As for now i want you to read about chip8 and write what you will need. Don't worry I'll get you started
 For example... DON'T SUE ME WIKIPEDIA!!!!
