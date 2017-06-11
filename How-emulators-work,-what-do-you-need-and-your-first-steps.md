@@ -133,9 +133,13 @@ CHIP-8 was most commonly implemented on 4K systems, such as the Cosmac VIP and t
 In modern CHIP-8 implementations, where the interpreter is running natively outside the 4K memory space, there is no need for any of the lower 512 bytes memory space to be used, but it is common to store font data in those lower 512 bytes (0x000-0x200).
 _____________________________________________________________________________________________________________________
 
-Okay no need to Understand all that tech blabling. You just need to extract the basics just do a grocery store list
-    Memory size: **4096** positions of **1 byte** each
-    Font memory needed: **512** positions of **1 byte** each
+Okay no need to Understand all that tech blabling. You just need to extract the basics just do a grocery store list:
+
+
+     Memory size: **4096** positions of **1 byte** each
+     Font memory needed: **512** positions of **1 byte** each
+
+
 Also take notice that it mentions that programs usually start at **0x200**, but how can we access a given memory address freely? Well we need some kind of COUNTER for the PROGRAM... some may say... a PROGRAM COUNTER or PC for short
 
 So how could we implement that, programming wise? Well first don't forget to include those Pre compiled headers :P
