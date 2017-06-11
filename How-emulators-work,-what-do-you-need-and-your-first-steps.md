@@ -2,17 +2,17 @@ Emulators are programs which function is to recreate as closely as possible the 
 
 **What do you need to create a emulator?**
 
--Documents describing the components of the target machine
--Documents or spreadsheet with info on the target CPU. Most consoles are based on CPUs available in the market at the time of their release. Granted there will be differences, but that's not gonna stop you isn't?? :P
--Knowledge on variable types, variable length or the desire to learn as you go
--Understanding on Logic operators, bitwise shifting and other bitwise shennanigans
--Windows programmer calculator (not even kidding on this one, this will be your best friend)
--An IDE with relaxing colors
--Knowledge on any programming language (High level langs recommended)
--Knowledge on some way of outputting graphics (SDL, OPENGL, std::cout << "*"; (don't do this hahahah)  
--A strong desire of having little social life :D
--The will to learn, to go on no matter what hardships you may encounter (you will, rather)*
--A high tolerance towards failures and understanding you are not going to code an emulator overnight
+* 1. -Documents describing the components of the target machine
+* 1. -Documents or spreadsheet with info on the target CPU. Most consoles are based on CPUs available in the market at the time of their release. Granted there will be differences, but that's not gonna stop you isn't?? :P
+* 1. -Knowledge on variable types, variable length or the desire to learn as you go
+* 1. -Understanding on Logic operators, bitwise shifting and other bitwise shennanigans
+* 1. -Windows programmer calculator (not even kidding on this one, this will be your best friend)
+* 1. -An IDE with relaxing colors
+* 1. -Knowledge on any programming language (High level langs recommended)
+* 1. -Knowledge on some way of outputting graphics (SDL, OPENGL, std::cout << "*"; (don't do this hahahah)  
+* 1. -A strong desire of having little social life :D
+* 1. -The will to learn, to go on no matter what hardships you may encounter (you will, rather)*
+* 1. -A high tolerance towards failures and understanding you are not going to code an emulator overnight
 
 Okay, now you know all that you need to work on your emulator. Where should you start, you ask me?
 
