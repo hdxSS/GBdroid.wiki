@@ -120,8 +120,8 @@ As my preferred language is C++ I will be focusing on that lang, but you should 
 
 So I already gave you all you need to start mapping your own emulator
 
-    unsigned char -> an 8bit/1byte container that can hold numbers between 0-255
-    unsigned short -> a 16bit/2 byte container that can hold numbers between 0 and 65535
+    **unsigned char -> an 8bit/1byte container that can hold numbers between 0-255**
+    **unsigned short -> a 16bit/2 byte container that can hold numbers between 0 and 65535**
 
 
 As for now i want you to read about chip8 and write what you will need. Don't worry I'll get you started
