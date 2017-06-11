@@ -65,8 +65,8 @@ Here we have a container and this container can hold 8 BITS, thus each one of th
 Why did I draw them like that? Well cause' when you have 8 BITS coupled like that is called a BYTE and BYTES have a lower region and an upper region. Just like with Arabic numbers 0000000002 is still 2 no matter how many left hand zeroes you have. Well Bytes work just like that, they have a MOST SIGNIFICANT BIT [MSB], AND A LESS SIGNIFICANT BIT [LSB], further more they are coupled into NIBBLES. A NIBBLE is a 4bit structure, so all combined... TADA behold my ASCII drawing skills
 
 
-MSB [0][0][0][0] [0][0][0][0] LSB  <- Read order (The number may grow using more left Hand spaces) 
-    UPPER NIBBLE  LOWER NIBBLE
+    MSB [0][0][0][0] [0][0][0][0] LSB  <- Read order (The number may grow using more left Hand spaces) 
+        UPPER NIBBLE  LOWER NIBBLE
 
 
 Okay, hopefully you are still awake (it gets better believe me xD ) So now we speak the same language. we can start laying the ground work
@@ -83,7 +83,7 @@ Well now we are in business, you can change the mode between HEX/DEC/OCT/BIN And
 
 Let's do a quick experiment and hopefully you will have your first AHA! moment
 
-input 1111 1111
+    input 1111 1111
 
 The first thing you may notice is that the number grows from the Right to the Left, but now that we have filled all those 1, we can do several things. for example change the mode to DEC and Yep sure enough you are seeing (255), now change the mode to HEX. You should see FF or as we will refer to them from now onward 0xFF
 
@@ -91,7 +91,7 @@ The first thing you may notice is that the number grows from the Right to the Le
 Let's break this down... Some of you maybe already had the AHA moment i was talking about. Most old arcades worked on 1byte Registers (a container for CPU math work, like score or level number) so as you reached level 255 the game would crash and you encountered the "Kill screen" as is known but... WHY? well.. you have an 8bit container... but what happens if we add 1? Go into decimal mode (and input 255 + 1)
 Okay, you and me know, that should be add to 256, but take a look at the binary representation below the number
 
-[0][0][0][1] [0][0][0][0] [0][0][0][0]
+    [0][0][0][1] [0][0][0][0] [0][0][0][0]
 
 Yep you went from this
            
@@ -100,12 +100,13 @@ Yep you went from this
 
 to this
 
- [0][0][0][1] [0][0][0][0] [0][0][0][0]   = 256 = 0x100                 
+     [0][0][0][1] [0][0][0][0] [0][0][0][0]   = 256 = 0x100                 
 
 
 The explanation is rather simple. When you add [0][9] + [0][1] in plain Arabic numbers, you obtain [1][0] in other words  you CARRY the 1, well with bits it happens the very same, Now imagine you only have a 8 digit display
-[1][1][1][1] [1][1][1][1] you went from this
-[0][0][0][0] [0][0][0][0] to this
+
+    [1][1][1][1] [1][1][1][1] you went from this
+    [0][0][0][0] [0][0][0][0] to this
 
 
 That's why old games have kill screens. You overflow the memory and all those precious numbers, the CPU was storing on an 8 bit container, are suddenly gone
@@ -141,16 +142,18 @@ then let's that by laying the ground Work
 
 We need an structure that can hold 4096 positions of 1 byte each, well for each position we could use unsigned char, but what about the positions... Well if you use an array you can lay how many position you want
 
-unsigned char memory[4096];
-unsigned char fontMemory[512];
+    unsigned char memory[4096];
+    unsigned char fontMemory[512];
 
 What about the PC (program counter if you already forgot) it has the be able to count from 0 to at least 4096 as it needs to be able to walk though all positions in the memory. So? I take you are stuck... Let's pop the windows Calc once more
 
 Go to DEC mode and write 4096 - Now take a look at the binary representation below the number... Yep
-0001 0000 0000 0000
+
+     0001 0000 0000 0000
+
 Okay so, using an unsigned char is out of the question as it holds from 0-255 (1byte in lenght ), but what about a 2 byte alternative? Yep, we should use
 
-unsigned short PC;
+    unsigned short PC;
 
 and there you go, we now have a memory container, a font memory container and a way of pointing which part of the memory we want to access. I know what you are thinking... Wasn't this supposed to be hard? haha It's not if you go step by step and use a logical approach
 
