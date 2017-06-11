@@ -3,7 +3,7 @@ Emulators are programs which function is to recreate as closely as possible the 
 **What do you need to create a emulator?**
 
 *  -Documents describing the components of the target machine
-*  -Documents or spreadsheet with info on the target CPU. Most consoles are based on CPUs available in the market at the time of their release. Granted there will be differences, but that's not gonna stop you isn't?? :P
+*  -Documents or spreadsheets with info on the target CPU. Most consoles are based on CPUs available in the market at the time of their release. Granted there will be differences, but that's not gonna stop you isn't?? :P
 *  -Knowledge on variable types, variable length or the desire to learn as you go
 *  -Understanding on Logic operators, bitwise shifting and other bitwise shennanigans
 *  -Windows programmer calculator (not even kidding on this one, this will be your best friend)
