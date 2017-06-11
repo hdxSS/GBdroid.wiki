@@ -119,6 +119,7 @@ As my preferred language is C++ I will be focusing on that lang, but you should 
  
 
 So I already gave you all you need to start mapping your own emulator
+
 unsigned char -> an 8bit/1byte container that can hold numbers between 0-255
 unsigned short -> a 16bit/2 byte container that can hold numbers between 0 and 65535
 
@@ -133,8 +134,8 @@ In modern CHIP-8 implementations, where the interpreter is running natively outs
 _____________________________________________________________________________________________________________________
 
 Okay no need to Understand all that tech blabling. You just need to extract the basics just do a grocery store list
-Memory size: **4096** positions of **1 byte** each
-Font memory needed: **512** positions of **1 byte** each
+    Memory size: **4096** positions of **1 byte** each
+    Font memory needed: **512** positions of **1 byte** each
 Also take notice that it mentions that programs usually start at **0x200**, but how can we access a given memory address freely? Well we need some kind of COUNTER for the PROGRAM... some may say... a PROGRAM COUNTER or PC for short
 
 So how could we implement that, programming wise? Well first don't forget to include those Pre compiled headers :P
