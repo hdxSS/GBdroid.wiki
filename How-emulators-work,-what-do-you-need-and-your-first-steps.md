@@ -32,7 +32,7 @@ http://www.multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter
 
 it contains a master class on Bitwise instructions and most of my guidance will come as derivative if you follow that guide. I will thought, try to explain things a little more in depth so you can have a firm grasp and lots of AHA! moments.
 
-About the last thing... I believe you can copy code and get your emulator running really fast, but sadly you will be tricking yourself into not knowing how to follow up, or finding that after your project, you don't have the technical knowledge to go on your own and jump into more complex systems. 
+About the last thing... I believe you can copy code and get your emulator running really fast, but sadly you will be tricking yourself into not knowing how to follow up, or finding out that after your project, you don't have the technical knowledge to go on your own and jump into more complex systems. 
 
 As an automation engineer I believe the best way to learn is by yourself and having AHA! moments, that's why i'm not gonna spoon feed you with code. Rather i'll teach the fundamentals you will need to continue growing on your own
 
