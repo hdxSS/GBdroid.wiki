@@ -59,7 +59,7 @@ the most basic unity of those 0s and 1s is the BIT
 Here we have a container and this container can hold 8 BITS, thus each one of those [0] is representing a BIT 
 
 
-[0][0][0][0] [0][0][0][0]
+    [0][0][0][0] [0][0][0][0]
 
 
 Why did I draw them like that? Well cause' when you have 8 BITS coupled like that is called a BYTE and BYTES have a lower region and an upper region. Just like with Arabic numbers 0000000002 is still 2 no matter how many left hand zeroes you have. Well Bytes work just like that, they have a MOST SIGNIFICANT BIT [MSB], AND A LESS SIGNIFICANT BIT [LSB], further more they are coupled into NIBBLES. A NIBBLE is a 4bit structure, so all combined... TADA behold my ASCII drawing skills
