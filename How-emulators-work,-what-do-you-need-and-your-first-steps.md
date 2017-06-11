@@ -95,6 +95,7 @@ Okay, you and me know, that should be add to 256, but take a look at the binary 
 
 Yep you went from this
            
+
               [1][1][1][1] [1][1][1][1]   = 255 = 0xFF
 
 to this
