@@ -31,7 +31,7 @@ Only being able to Stack sub routines won´t do much unless you have some way of
     unsigned char memory[4096];
     unsigned short PC;
 
-An Address is, pardon de pun, Addressed by walking through the memory using the Program counter(PC), so if you want to access and address you should say
+An Address is, pardon de pun, Addressed by walking through the memory using the Program counter(PC), so if you want to access the **position** of and address you should say
 
     memory[PC]
 
@@ -42,7 +42,23 @@ To answer this you can just pop the calculator once more and use your logic powe
 
     unsigned char I;
 
-    //Continued
+**WRONG**! Haha I'm sorry, allow me to take you on an hipothetical yourney. 
+Let's say we use this way. Suppose I have an arbitrary string of numbers like this 
+
+    AF 23 89 DE RT F2
+
+We are on DE an we have to enter a subroutine, so using our trusty unsigned char we assign
+
+
+    I = memory[pc];
+
+Now, we are back from the subroutine... We are deep into an unknown address, but don't worry... Let's just jump to I... Except that 
+
+    I = 0xDE
+
+NICE! exactly what I wanted, now where was 0xDE??? Ohhh shiiiii#@$&
+
+
 
 
 
