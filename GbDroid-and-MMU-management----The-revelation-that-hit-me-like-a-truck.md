@@ -29,4 +29,25 @@ Seems familiar?? It should, so far you are here
 Now after a while your correctly implemented CPU will start looping like crazy while adjusting the registers values, furthermore you should encounter a few Load 8bitReg / 16bitReg to $xx, $aabb 
 
 
-Now if you think about it a Register only contains a snapshot of a realtime value. REGISTERS are not arrays so their function is to store an inmediate value 
+Now if you think about it a Register only contains a snapshot of a realtime value. REGISTERS are not arrays so their function is to store an inmediate value. LATER ON, **IF** and **WHEN** the program needs that exact value in an address, it will call a WRITE TO MEM Opcode likes the ones I previously described. 
+
+These one's are responsible of creating the sprites in the reserved sprite/map memory and while they are being executed the program shouldn't be able of triggering interrupts. 
+
+That awful JR NZ loop you went into was just to prepare a given value on the register before it's stored on the memory. 
+
+
+So, logic dictates... Even if you are not concentrating on Interrupts, you should at least map three
+
+The Interrupt enabler
+The Interrupt disabler
+And the Interrupt Flag (the one that stores which one is which) 
+
+After you've done that you will see what's actually going on... 
+
+
+If you are a debugger junkie like me, you should also take the time to create an if case for each Interrupt flag value this way you will know exactly what the game wants you THE PROGRAMMER to implement 
+
+Haha sounds like it should be backwards, but that's today subway revelation =) 
+
+]-[Dx
+
