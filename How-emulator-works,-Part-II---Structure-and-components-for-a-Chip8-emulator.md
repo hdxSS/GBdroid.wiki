@@ -120,7 +120,7 @@ An opcode as it names implies is known as "Operation code" and tho' it may sound
 
 What is a ROM?
 
-If you are an emulation junkie, I bet you said... "Well, that't easy a GAME!" And you will be right. ROM comes from the acronym **R**ead **O**nly **M**emory and it's basically a game. But what's so important about a ROM being a game? Well for starters it means the contents can't be changed, just accessed and addressed. Now... Ever tried opening a ROM in notepad?
+If you are an emulation junkie, I bet you said... "Well, that't easy a GAME!" And you will be right. ROM comes from the acronym **R**ead **O**nly **M**emory and it's basically a game. But what's so important about a ROM being a game? Well for starters, it means the contents can't be changed, just accessed and addressed. Now... Ever tried opening a ROM in notepad?
 
       ¢.Â.2.¢.Ð.p.0@..`.q.1 ....€@ . @€.
 
@@ -132,7 +132,7 @@ So what's so unique about a bunch of garbage characters? Well everything actuall
 
 This is the corrected string after being translated from hex
 
-Now we from wikipedia, we know the following tidbit of information
+Now,from wikipedia, we know the following tidbit of information
 
     CHIP-8 has 35 opcodes, which are all two bytes long and stored big-endian. The opcodes are listed below, in hexadecimal and with the following symbols:
 
