@@ -91,7 +91,7 @@ Let's see Monochrome, means only two colors black and white. Sadly C++ don't hav
 
 Actually 255 and we only need two and they are kinda self explanatory. If you have some knowledge on how RGB color works you are set, and probably are urging me, to go on and stop rambling :D ,but i'm here to address those who want insight and a complete understanding of the WHYs and HOWs of the topic at hand. 
 
-The thing is really simple. Think on Pink Floid famous prismatic logo. All colors combined forms the white (and from white and derivating on all length waves is where colors are born as seen by us)
+The thing is really simple. Think of Pink Floid famous prismatic logo. All colors combined forms the white (and from white and derivating on all length waves is where colors are born as seen by us)
 
 
 So what's the maximum value we can store in an unsigned char variable? YEP!
