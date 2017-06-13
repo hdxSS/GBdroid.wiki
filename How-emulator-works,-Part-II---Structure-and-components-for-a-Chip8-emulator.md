@@ -75,8 +75,8 @@ I bet you see the conundrum we are in. "I" shouldn't contain the **element** of 
 
 So we need a Stack , which in this case is of 16 levels and also we are storing 2byte variables on it... So
 
-unsigned short Stack[16]; 
-unsigned int SP; //Only integer positive numbers to travel up and down the stack
+    unsigned short Stack[16]; 
+    unsigned int SP; //Only integer positive numbers to travel up and down the stack
 
 
 We are just gonna speedrun through the last ones, so strap in. 
