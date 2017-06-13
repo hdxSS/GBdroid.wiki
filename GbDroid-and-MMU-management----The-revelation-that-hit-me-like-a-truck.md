@@ -5,7 +5,7 @@ I was wondering why GBDroid wasn't accessing other memories slots than the Rom b
 
 Well, after putting a little work on the CPU side of things and after laying my initial an naive MMU method I came to a conclusion... 
 
-WHILE READING A ROM IT WRITES FROM REGISTERS NOT DIRECTLY INTO MEMORY BUT INTO REGISTERS 
+WHILE READING A ROM IT PASSES INFORMATION TO REGISTERS, FROM REGISTERS AND TO A MEM ADDRESS
 
 Why this seems like a big deal you are asking?...., well this is the point most people get stuck. Their emulator is mature enough to step a ROM cart, both Registers and flags are working and have the exact same value as your other's fellow emulators but why.... Is mine stuck in a loop? Why [Pc] doesn't access the VRAM
 
