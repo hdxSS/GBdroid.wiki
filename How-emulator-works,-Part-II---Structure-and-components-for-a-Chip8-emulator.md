@@ -5,10 +5,10 @@ By reading about registers you should have been able to also create the containe
 ,but again if the logic behind your selection is not clear... Well, I'll walk you through it. Don´t get used tho´ hand holding will just slow down your progress. 
 
 
-As a rule to live by... Programmers must challenge themselves in order to keep growing, don´t stay on your confort zone or use the same approach twice to solve the same problem.
+As a rule to live by... Programmers must challenge themselves in order to keep growing, don´t stay on your comfort zone or use the same approach twice to solve the same problem.
 
 
-But i digress, onto registers! Okay let´s see 16 8 bit registers numbered 0-F, this is an easy one. We already now which 8bit countainer to use so we have several possible ways of doing it. Let´s explore two possible ways on implementing registers.
+But i digress, onto registers! Okay let´s see 16 8 bit registers numbered 0-F, this is an easy one. We already now which 8bit container to use so we have several possible ways of doing it. Let´s explore two possible ways on implementing registers.
 
 We could do:
 
@@ -17,7 +17,9 @@ We could do:
 And we will be fine, we still have lots of room for variables in our program memory don´t we? 
 
 **NO!** another golden rule while programming is: "be smart", code for your future self, make him proud of you sparing him 
- a costly and time consuming rewrite. Always imagine your code is going to be discovered in a few years by an IT archaeologist... You only had one chance to make a good impression and guess what...?? You blew it ahahah
+ a costly and time consuming rewrite. 
+
+Always imagine your code is going to be discovered in a few years by an IT archaeologist... You only had one chance to make a good impression and guess what...?? You blew it ahahah
 
 So.. try to use your space efficiently, not only your code will be neater, but also it will be understandable and easy to follow. Remember longer programs don´t equate to working harder... or rather it does, but not in a good way
 
