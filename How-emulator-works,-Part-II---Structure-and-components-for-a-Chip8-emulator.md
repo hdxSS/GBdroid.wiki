@@ -232,7 +232,7 @@ Yep! shifting when there is no information, just add a bunch of zeros and that's
 GRATZ! you just created your first opcode! Wait... i thought opcodes were on the CPU??? That's the beauty of this! Earlier on, I asked you if you ever opened a ROM in NOTEPAD. Well ROMS/Games are nothing more than a ordered set of instructions
 
 
-The memory on a ROM is nothing more than a bunch of Opcodes and thankfully for us they are all **(IN THIS CASE)** 2byte long. Don't get used tho' after a while you will be seeing machines like Gameboy which opcodes range between 1 and 3 in lenght, so it's important to take in consideration that opcodes can differ in length and what follows is their parameters. BUT! we are getting ahead of ourselves. let's go back to our comfy chip8 on these cool 2byte instructions. So to recap if you wanted to do it programatically you first need to access the two chars we want to merge
+The memory on a ROM is nothing more than a bunch of Opcodes and thankfully for us they are all **(IN THIS CASE)** 2byte long. Don't get used tho' after a while you will be seeing machines like Gameboy which opcodes range between 1 and 3 in lenght, so it's important to take in consideration that opcodes can differ in length and what follows are their parameters. BUT! we are getting ahead of ourselves. let's go back to our comfy chip8 on these cool 2byte instructions. So to recap if you wanted to do it programatically you first need to access the two chars we want to merge
 
 We already now how to access a member of the memory.
 
