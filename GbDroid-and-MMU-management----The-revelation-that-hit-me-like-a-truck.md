@@ -13,14 +13,13 @@ Why this seems like a big deal you are asking?...., well this is the point most 
 Whyyyyyyyyyyyyy?? 
 
 
-THE THING you don't realize is... It tries, but you don't allow it. **INTERRUPTIONS MAN**
+THE THING you don't realize is... It shouldn't.... PC is where we are at. The only way to access a memory element besides the Rom cart is that an opcode commanded a register to write or fetch a register. (don't quote me on this, I'm still learning but this way it makes a lot more of sense) we'll and to be able to switch from tasks on the fly we need???   **INTERRUPTIONS MAN** and I know when you started you thought this was a topic for later, that you would be fine not having sound or serial comms, but nope it's time to get wet! 
 
-
-Allow me to explain. 
+So backing down a bit...
 
 If some number is pushed into a REGISTER it means you are writing a value into it... 
 
-Yeah I know, what's the big news about that... Well, now you combine your registers and have a 16bit entity that will be hold a maximum 0xFFFF number... 
+Yeah I know, what's the big news about that... Well, now you combine your registers and have a 16bit entity that will be holding a maximum 0xFFFF number... 
 
 
 Seems familiar?? It should, so far you are here
@@ -48,7 +47,7 @@ And the Interrupt Flag (the one that stores which one is which)
 After you've done that you will see what's actually going on... 
 
 
-If you are a debugger junkie like me, you should also take the time to create an if case for each Interrupt flag value this way you will know exactly what the game wants you,  THE PROGRAMMER to implement 
+If you are a debugger junkie like me, you should also take the time to create an if case for each Interrupt flag value, this way you will know exactly what the game wants you,  THE PROGRAMMER to implement 
 
 Haha sounds like it should be backwards, but that's today subway revelation =) 
 
