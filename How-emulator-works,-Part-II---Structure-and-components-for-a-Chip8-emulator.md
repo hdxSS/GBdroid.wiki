@@ -54,7 +54,7 @@ Now don't get confused by this.
 PC is a unsigned short variable, while memory is a unsigned char variable. So how is that i'm combining them
 
 
-To answer this, you can just pop the calculator, once more and use your raw logic! First memory it's an 8bit entity wich is declared as an array of 4096 positions, so by using PC you are just saying. HEY! i want to access 1 of those 4096 positions... and then save them to a container variable. THUS! that container variable should be of type???
+To answer this, you can just pop the calculator, once more and use your raw logic! First memory it's an 8bit entity wich is declared as an array of 4096 positions, so by using PC you are just saying. HEY! i want to access 1 of those 4096 elements... and then save them to a container variable. THUS! that container variable should be of type???
 
     unsigned char I;  
 
