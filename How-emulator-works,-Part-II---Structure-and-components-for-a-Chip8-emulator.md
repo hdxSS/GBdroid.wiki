@@ -39,12 +39,13 @@ Let's say you are playing space invaders. Every time you destroy a ship, the gam
 
 
 First we need an structure which can hold several levels of **STACKED** sub routines
-Only being able to Stack sub routines won´t do much unless you have some way of **Counting which level is active**, so We also need an **STACK POINTER(SP)**. Finally, what we want to save on the STACK is a given position for an address in memory. Let´s back down a bit
+
+Only being able to Stack sub routines won´t do much unless you have some way of **Counting which level is active**.  We also then, need a **STACK POINTER(SP)**. Finally, what we want to save on the STACK is a given position for an address in memory. Let´s back down a bit
 
     unsigned char memory[4096];
     unsigned short PC;
 
-An Address is, pardon the pun, addressed by walking through the memory using the Program counter(PC), so if you want to access the **position** of and address you should say
+An Address is, pardon the pun, addressed by walking through the memory using the Program counter(PC), so if you want to access the **element contained** by an address you should say
 
     memory[PC]
 
