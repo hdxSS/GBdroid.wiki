@@ -22,7 +22,7 @@ When you think you are home free and understand everything there is to understan
 
 I/O registers
 
-As of now you've only dealt with CPU registers. and I know you think you got a good understanding of how they work and how you can harness they power to do your bidding, but then there are this I/O registers that seem to elude most people. Other discard them as... "Well i'm just gonna implement them later" while other go further still and think they are just tech nonsense and you don't really need them to get you emulator working.
+As of now you've only dealt with CPU registers. and I know you think you got a good understanding of how they work and how you can harness they power to do your bidding, but then there are these I/O registers that seem to elude most people. Other discard them as... "Well i'm just gonna implement them later" while other go further still and think they are just tech nonsense and you don't really need them to get you emulator working.
 
 
 Let me tell you here and now they are WRONG. I/O registers are a core part of the emulator.
