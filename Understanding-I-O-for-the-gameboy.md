@@ -57,7 +57,7 @@ When you started with chip8 you got the idea that the V[] registers were multipu
 And you wouldn't know anything of this just by reading Cribsheet or the Pandocs as it's never really explained, but in the official documents it´s clear that C it´s not a multipurpose register, but rather a REALLY specific one
 
 
-Now if you take a glance at the memory addresses the I/O register often work with you will find stuff like this
+Now if you take a glance at the memory addresses the I/O register often work with, you will find stuff like this
 
     FF01
     FF02
