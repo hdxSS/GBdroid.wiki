@@ -2,7 +2,7 @@ Coming from chip8 or any other lesser console than Gameboy you will inevitably f
 
 For one, the memory has to be split in given sections or banks as each section store specific information. 
 
-This is by far the most daunting task when attempting to emulate a new system you are not familiar with for the first time. 
+This is by far the most daunting task when attempting to emulate a new system, you are not familiar with for the first time. 
 
 
 The idea for an MMU is quite simple, but you have to think about it logically in order to make sense out of it
