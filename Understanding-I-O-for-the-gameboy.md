@@ -7,7 +7,7 @@ This is by far the most daunting task when attempting to emulate a new system, y
 
 The idea for an MMU is quite simple, but you have to think about it logically in order to make sense out of it
 
-First you must have containers for the target memory address and one for the container where you want to save it. 
+First you must have containers for the target memory address and another one for where you want to save the information contained on a memory. 
 
 Second you need to understand that there will be times where you will want to READ and others when you will want to WRITE, from and to the memory. This may be giving you an idea of what you need and how to implement it... But this is just the MMU. 
 
