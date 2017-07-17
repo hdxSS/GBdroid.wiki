@@ -49,9 +49,11 @@ And why it doesn´t work is actually pretty simple.
 When you started with chip8 you got the idea that the V[] registers were multipurpose and thus, it doesn't really matter the use you gave them, BUT! Gb is a different beast. Here the registers have a sole purpose
 
 
-    A: Accumulator Flag
+    A: Accumulator register
     F: Flag Storing
     C: I/O Register Mode pointer register
+    D: Pointer
+
  
 
 And you wouldn't know anything of this just by reading Cribsheet or the Pandocs as it's never really explained, but in the official documents it´s clear that C it´s not a multipurpose register, but rather a REALLY specific one
